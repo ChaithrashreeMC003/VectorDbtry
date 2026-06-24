@@ -1,0 +1,35 @@
+﻿RAG stands for Retrieval Augmented Generation.
+
+A RAG application combines a Large Language Model (LLM) with external knowledge retrieval.
+
+The typical RAG workflow is:
+
+1. Split documents into chunks.
+2. Generate embeddings for each chunk.
+3. Store embeddings in a vector database.
+4. Convert the user's query into an embedding.
+5. Search for the most relevant chunks.
+6. Send the retrieved context to the LLM.
+7. Generate an answer based on the retrieved information.
+
+Qdrant is a vector database designed for similarity search and AI applications.
+
+Ollama allows developers to run open-source large language models locally.
+
+The nomic-embed-text model is commonly used to generate embeddings for retrieval systems.
+
+Llama 3.2 is a family of open-source language models that can be used for question answering, summarization, and chat applications.
+
+Vector databases store embeddings and enable semantic search. Semantic search finds information based on meaning rather than exact keyword matches.
+
+In a .NET application, Qdrant can be used together with Ollama to build a local Retrieval Augmented Generation system.
+
+Benefits of RAG:
+- Reduces hallucinations.
+- Provides up-to-date information.
+- Allows the model to answer questions from custom documents.
+- Supports enterprise knowledge bases.
+
+A chunk is a smaller piece of a larger document. Chunking helps retrieval systems find relevant information efficiently.
+
+Embeddings are numerical representations of text. Similar text produces similar embeddings.
